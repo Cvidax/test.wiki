@@ -1,17 +1,151 @@
 <details>
-<summary>L</summary>
-<blockquote>
-<details>
-<summary>C</summary>
-<blockquote>
-&#x25cf; a
-</blockquote>
+    <summary>Re</summary>
+    <blockquote>
+        <details>
+            <summary>B</summary>
+            <blockquote>
+                <details>
+                    <summary>Ma</summary>
+                        <blockquote>
+                            &#x25cf; 
+                        </blockquote>
+                </details>
+                <details>
+                    <summary>G</summary>
+                        <blockquote>
+                            &#x25cf;
+                        </blockquote>
+                </details>
+                <details>
+                    <summary>S</summary>
+                        <blockquote>
+                            &#x25cf; 
+                        </blockquote>
+                </details>
+                <details>
+                    <summary>E</summary>
+                        <blockquote>
+                            &#x25cf;
+                        </blockquote>
+                </details>
+                <details>
+                    <summary>C</summary>
+                        <blockquote>
+                            &#x25cf; 
+                        </blockquote>
+                </details>
+            </blockquote>
+        </details>
+        <details>
+            <summary>Font</summary>
+            <blockquote>
+                <details>
+                    <summary>Ma</summary>
+                        <blockquote>
+                            &#x25cf; 
+                        </blockquote>
+                </details>
+                <details>
+                    <summary>G</summary>
+                        <blockquote>
+                            &#x25cf; 
+                        </blockquote>
+                </details>
+                <details>
+                    <summary>E</summary>
+                        <blockquote>
+                            &#x25cf; 
+                        </blockquote>
+                </details>
+                <details>
+                    <summary>Co</summary>
+                        <blockquote>
+                            &#x25cf; 
+                        </blockquote>
+                </details>
+            </blockquote>
+        </details>
+        <details>
+            <summary>La</summary>
+            <blockquote>
+                <details>
+                    <summary>Ma</summary>
+                        <blockquote>
+                            &#x25cf; 
+                        </blockquote>
+                </details>
+                <details>
+                    <summary>G</summary>
+                        <blockquote>
+                            &#x25cf; 
+                        </blockquote>
+                </details>
+                <details>
+                    <summary>S</summary>
+                        <blockquote>
+                            &#x25cf; 
+                        </blockquote>
+                </details>
+                <details>
+                    <summary>E</summary>
+                        <blockquote>
+                            &#x25cf;
+                        </blockquote>
+                </details>
+                <details>
+                    <summary>C</summary>
+                        <blockquote>
+                            &#x25cf; 
+                        </blockquote>
+                </details>
+                <hr>
+                <details>
+                    <summary>SE</summary>
+                        <blockquote>
+                            <details>
+                                <summary>M</summary>
+                                    <blockquote>
+                                        &#x25cf;
+                                    </blockquote>
+                            </details>
+                            <details>
+                                <summary>S</summary>
+                                    <blockquote>
+                                        &#x25cf;
+                                    </blockquote>
+                            </details>
+                            <details>
+                                <summary>C</summary>
+                                    <blockquote>
+                                        &#x25cf; 
+                                    </blockquote>
+                            </details>
+                        </blockquote>
+                    </details>
+                    <details>
+                        <summary>BE</summary>
+                        <blockquote>
+                            <details>
+                                <summary>M</summary>
+                                    <blockquote>
+                                        &#x25cf; 
+                                    </blockquote>
+                            </details>
+                            <details>
+                                <summary>S</summary>
+                                    <blockquote>
+                                        &#x25cf; 
+                                    </blockquote>
+                            </details>
+                            <details>
+                                <summary>C</summary>
+                                    <blockquote>
+                                        &#x25cf;
+                                    </blockquote>
+                            </details>
+                        </blockquote>
+                </details>
+            </blockquote>
+        </details>
+    </blockquote>
 </details>
-<hr>
-<details>
-<summary>SE</summary>
-<details><summary>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA</summary></details>
-</details>
-</blockquote>
-</details>
-
